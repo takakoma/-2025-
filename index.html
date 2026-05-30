@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2025アメリカ研修</title>
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#f5f5f7;color:#1d1d1f}
+.hero{padding:80px 20px;text-align:center;background:linear-gradient(135deg,#fff,#e9eef7)}
+.card{max-width:900px;margin:30px auto;background:#fff;border-radius:24px;padding:30px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+input{padding:14px;width:250px;border-radius:12px;border:1px solid #ccc}
+button,.btn{padding:14px 24px;border:none;border-radius:12px;background:#0071e3;color:#fff;text-decoration:none;cursor:pointer;display:inline-block}
+.hidden{display:none}
+.notice{background:#fff7e6;padding:15px;border-radius:12px;margin:15px 0}
+.qr{text-align:center}
+.footer{text-align:center;padding:40px;color:#666}
+</style>
+</head>
+<body>
+<div class="hero">
+<h1>2025アメリカ研修</h1>
+<p>海城中学校 アメリカ研修 写真ギャラリー</p>
+</div>
+
+<div class="card" id="login">
+<h2>閲覧認証</h2>
+<p>閲覧期限：2026年8月31日</p>
+<input type="password" id="pw" placeholder="パスワード">
+<button onclick="login()">入室</button>
+<p id="msg"></p>
+</div>
+
+<div class="card hidden" id="content">
+<h2>フォトギャラリー</h2>
+<div class="notice">
+<strong>閲覧期限：</strong>2026年8月31日
+</div>
+<p>
+<a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1BTZhtuz4NcC8N2f2U-HkzY312RfPgGNM?usp=sharing">写真を見る・ダウンロードする</a>
+</p>
+<div class="qr">
+<h3>共有用QRコード</h3>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https://drive.google.com/drive/folders/1BTZhtuz4NcC8N2f2U-HkzY312RfPgGNM?usp=sharing">
+</div>
+</div>
+
+<div class="footer">2025 海城中学校 アメリカ研修</div>
+
+<script>
+function login(){
+if(document.getElementById('pw').value==='kaijoameken2025'){
+document.getElementById('login').classList.add('hidden');
+document.getElementById('content').classList.remove('hidden');
+}else{
+document.getElementById('msg').innerText='パスワードが違います';
+}
+}
+</script>
+</body>
+</html>
